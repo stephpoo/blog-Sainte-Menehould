@@ -1,0 +1,55 @@
+{
+  "batch": "data-whatsapp-02",
+  "source": "Groupe WhatsApp Maison",
+  "generated_at": "2026-12-28T00:35:00+01:00",
+  "posts": [
+    {
+      "id": "2026-12-14-xylophene-et-robinet-cuisine",
+      "date": "2026-12-14",
+      "title": "Traitement au xylophène terminé et intervention sur la plomberie",
+      "tags": ["Charpente", "Traitement bois", "Plomberie"],
+      "text": "Après un passage chez BigMat et le déchargement des matériaux sur place à Sainte-Menehould, l'application du xylophène sur les poutres a été finalisée.\n\nPoints clés de la journée :\n- Approvisionnement et déchargement des fournitures depuis BigMat.\n- Fin de l'application du traitement xylophène pour protéger le bois.\n- Première intervention sur le robinet de la cuisine qui génère des coups de bélier (résultat mitigé, à suivre).",
+      "images": []
+    },
+    {
+      "id": "2026-12-10-nettoyage-poutres",
+      "date": "2026-12-10",
+      "title": "Nettoyage complet des poutres avant traitement",
+      "tags": ["Charpente", "Préparation"],
+      "text": "Une étape de préparation indispensable a été réalisée : l'ensemble des poutres a été nettoyé en amont du traitement de protection.\n\nPoints clés de la journée :\n- Nettoyage des poutres existantes avant application du xylophène.",
+      "images": []
+    },
+    {
+      "id": "2026-12-09-perçage-trepan",
+      "date": "2026-12-09",
+      "title": "Avancée du perçage au trépan et commande de rallonge",
+      "tags": ["Outillage", "Maçonnerie"],
+      "text": "Poursuite des opérations de perçage au trépan. Après une première passe sans rallonge, le démontage du trépan pour ajouter la rallonge a demandé un peu d'huile de coude (clé de 41 introuvable en magasin, pièce finalement débloquée).\n\nPoints clés de la journée :\n- Perçage initial effectué sans rallonge.\n- Déblocage et démontage du trépan pour le montage de la rallonge.\n- Commande d'une rallonge supplémentaire nécessaire pour atteindre la profondeur voulue.",
+      "images": []
+    },
+    {
+      "id": "2026-12-07-approvisionnement-poutres",
+      "date": "2026-12-07",
+      "title": "Réception des poutres neuves pour la reprise du bois abîmé",
+      "tags": ["Charpente", "Approvisionnement"],
+      "text": "Les poutres destinées à remplacer les tronçons fragilisés par la pluie ont été récupérées à la scierie de Châlons, accompagnées de la quincaillerie de fixation.\n\nPoints clés de la journée :\n- Achat des nouvelles poutres à la scierie.\n- Acquisition des fixations et du petit matériel de chantier.\n- Déchargement des matériaux sur le chantier à Sainte-Menehould.",
+      "images": []
+    },
+    {
+      "id": "2026-12-02-preparation-elagage-lierre",
+      "date": "2026-12-02",
+      "title": "Dégagement des abords et préparation avant remplacement des poutres",
+      "tags": ["Préparation", "Extérieur"],
+      "text": "En attendant de remplacer les sections de bois abîmées, le chantier a été nettoyé et dégagé pour travailler dans de bonnes conditions.\n\nPoints clés de la journée :\n- Découpe et suppression de tout ce qui dépassait (chevilles en bois, clous et éléments métalliques).\n- Élagage de quelques arbres.\n- Débroussaillage et retrait du lierre.",
+      "images": []
+    },
+    {
+      "id": "2026-12-01-montage-betonniere",
+      "date": "2026-12-01",
+      "title": "Montage de la bétonnière",
+      "tags": ["Outillage", "Maçonnerie"],
+      "text": "Le montage de la bétonnière est presque terminé. Il reste une dernière vis à insérer au niveau du volant de basculement de la cuve avant la mise en service.",
+      "images": []
+    }
+  ]
+}
