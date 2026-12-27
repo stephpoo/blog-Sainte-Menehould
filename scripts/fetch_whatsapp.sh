@@ -106,51 +106,7 @@ fi
 whatsapp messages "${ARGS[@]}" > "${OUT_JSON}"
 echo "    -> ${OUT_JSON}"
 
-echo "3/3 Téléchargement des images vers ${MEDIA_DIR}..."
-python3 - "${OUT_JSON}" "${GROUP_JID}" "${MEDIA_DIR}" <<'PY'
-import json
-import subprocess
-import sys
-from pathlib import Path
-
-json_path = Path(sys.argv[1])
-group_jid = sys.argv[2]
-media_dir = Path(sys.argv[3])
-
-raw = json_path.read_text(encoding="utf-8").strip()
-if not raw:
-    print("    (aucun message exporté)")
-    raise SystemExit(0)
-
-try:
-    data = json.loads(raw)
-except json.JSONDecodeError as exc:
-    print(f"    Attention : sortie JSON non reconnue ({exc})")
-    raise SystemExit(0)
-
-items = data if isinstance(data, list) else data.get("messages", data.get("data", []))
-if not isinstance(items, list):
-    print("    (format de liste non reconnu, médias ignorés)")
-    raise SystemExit(0)
-
-count = 0
-for msg in items:
-    if not isinstance(msg, dict):
-        continue
-    msg_type = str(msg.get("type") or msg.get("media_type") or "").lower()
-    if "image" not in msg_type:
-        continue
-    msg_id = msg.get("id") or msg.get("message_id")
-    if not msg_id:
-        continue
-    cmd = ["whatsapp", "download", str(msg_id), "--chat", group_jid]
-    res = subprocess.run(cmd, cwd=media_dir, capture_output=True, text=True)
-    if res.returncode == 0:
-        count += 1
-    else:
-        print(f"    Échec téléchargement {msg_id} : {res.stderr.strip()}")
-
-print(f"    -> {count} image(s) téléchargée(s)")
-PY
+echo "3/3 Téléchargement et déchiffrement des images vers ${MEDIA_DIR}..."
+python3 "${SCRIPT_DIR}/download_media.py" --chat "${GROUP_JID}" --out "${MEDIA_DIR}" --limit "${LIMIT}"
 
 echo "Terminé ! Les données brutes sont dans ${INBOX_DIR} (ignoré par Git)."

@@ -1,8 +1,99 @@
 {
   "batch": "data-whatsapp-02",
   "source": "Groupe WhatsApp Maison",
-  "generated_at": "2026-12-28T00:35:00+01:00",
+  "generated_at": "2026-12-28T00:45:00+01:00",
   "posts": [
+    {
+      "id": "2026-12-17-trepan-avancement",
+      "date": "2026-12-17",
+      "title": "Avancée du perçage au trépan",
+      "tags": ["Outillage", "Maçonnerie"],
+      "text": "Nouvelle séance de perçage avec la carotteuse (trépan et rallonge) entre l'intérieur et l'extérieur. Une journée exigeante pour le dos, avec des passages techniques le long des gaines existantes.",
+      "images": [
+        {
+          "src": "assets/images/2026-12-17-trepan-interieur-01.jpg",
+          "caption": "Trépan avec rallonge en position côté intérieur"
+        },
+        {
+          "src": "assets/images/2026-12-17-trepan-exterieur-02.jpg",
+          "caption": "Installation du perçage côté extérieur près des gaines"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-16-grange-et-murs-pierre",
+      "date": "2026-12-16",
+      "title": "Point photo : grange, bardage, murs en pierre et façade",
+      "tags": ["Charpente", "Façade", "Pierre"],
+      "text": "Fin de journée de chantier à 19h30 avec un tour complet en images de l'avancement : façade et portail, mur en pierres apparentes, accès grange, pose de la membrane sous le bardage et jonction entre ossature bois et maçonnerie.",
+      "images": [
+        {
+          "src": "assets/images/2026-12-16-facade-portail-08.jpg",
+          "caption": "Façade et grand portail en bois"
+        },
+        {
+          "src": "assets/images/2026-12-16-mur-pierre-04.jpg",
+          "caption": "Mur en pierres apparentes à l'intérieur"
+        },
+        {
+          "src": "assets/images/2026-12-16-grange-bache-05.jpg",
+          "caption": "Intérieur de la grange et pose de l'écran"
+        },
+        {
+          "src": "assets/images/2026-12-16-membrane-charpente-09.jpg",
+          "caption": "Détail de la membrane côté charpente"
+        },
+        {
+          "src": "assets/images/2026-12-16-bardage-exterieur-06.jpg",
+          "caption": "Reprise du bas du bardage extérieur"
+        },
+        {
+          "src": "assets/images/2026-12-16-jonction-pierre-bois-07.jpg",
+          "caption": "Jonction entre mur en pierre et ossature bois"
+        },
+        {
+          "src": "assets/images/2026-12-16-poutre-mur-pierre-10.jpg",
+          "caption": "Poutre basse reposant sur le mur en pierre"
+        },
+        {
+          "src": "assets/images/2026-12-16-exterieur-pac-03.jpg",
+          "caption": "Accès cour et unité extérieure pompe à chaleur"
+        },
+        {
+          "src": "assets/images/2026-12-16-acces-grange-02.jpg",
+          "caption": "Porte d'accès vers la pièce en pierre"
+        },
+        {
+          "src": "assets/images/2026-12-16-detail-porte-01.jpg",
+          "caption": "Détail menuiserie et seuil de porte"
+        },
+        {
+          "src": "assets/images/2026-12-16-sol-percage-11.jpg",
+          "caption": "Point de perçage au sol près de la pierre"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-15-reseaux-et-betonniere",
+      "date": "2026-12-15",
+      "title": "Réseaux d'évacuation et préparation bétonnière",
+      "tags": ["Plomberie", "Réseaux", "Extérieur"],
+      "text": "État des lieux en images des réseaux d'eau et des conduits d'évacuation en tranchée, avec la bétonnière prête à l'extérieur pour les prochaines reprises de maçonnerie.",
+      "images": [
+        {
+          "src": "assets/images/2026-12-15-reseaux-evacuation-01.jpg",
+          "caption": "Conduits d'évacuation dans la tranchée"
+        },
+        {
+          "src": "assets/images/2026-12-15-piece-reseaux-02.jpg",
+          "caption": "Distribution des réseaux d'eau dans la pièce"
+        },
+        {
+          "src": "assets/images/2026-12-15-betonniere-03.jpg",
+          "caption": "Bétonnière en place dans le jardin"
+        }
+      ]
+    },
     {
       "id": "2026-12-14-xylophene-et-robinet-cuisine",
       "date": "2026-12-14",
@@ -10,6 +101,35 @@
       "tags": ["Charpente", "Traitement bois", "Plomberie"],
       "text": "Après un passage chez BigMat et le déchargement des matériaux sur place à Sainte-Menehould, l'application du xylophène sur les poutres a été finalisée.\n\nPoints clés de la journée :\n- Approvisionnement et déchargement des fournitures depuis BigMat.\n- Fin de l'application du traitement xylophène pour protéger le bois.\n- Première intervention sur le robinet de la cuisine qui génère des coups de bélier (résultat mitigé, à suivre).",
       "images": []
+    },
+    {
+      "id": "2026-12-11-charpente-toiture-interieur",
+      "date": "2026-12-11",
+      "title": "Charpente, toiture et suivi des pièces intérieures",
+      "tags": ["Charpente", "Toiture", "Intérieur"],
+      "text": "Série de photos prises sur place : avancée autour de la charpente et du bardage de la grange, contrôle côté tuiles, avancement des joints dans la pièce intérieure et repérage des circulations.",
+      "images": [
+        {
+          "src": "assets/images/2026-12-11-charpente-01.jpg",
+          "caption": "Vue de la charpente et du bardage côté grange"
+        },
+        {
+          "src": "assets/images/2026-12-11-charpente-bache-02.jpg",
+          "caption": "Écran en cours de mise en place sous le bardage"
+        },
+        {
+          "src": "assets/images/2026-12-11-toiture-tuiles-03.jpg",
+          "caption": "Accès toiture et vérification des tuiles"
+        },
+        {
+          "src": "assets/images/2026-12-11-interieur-placo-04.jpg",
+          "caption": "Pièce intérieure avec fenêtre et joints de placo"
+        },
+        {
+          "src": "assets/images/2026-12-11-reperage-passage-05.jpg",
+          "caption": "Repérage des passages et accès intérieurs"
+        }
+      ]
     },
     {
       "id": "2026-12-10-nettoyage-poutres",
