@@ -1,0 +1,18 @@
+# Données privées WhatsApp (ne JAMAIS commiter !)
+inbox/
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+*.session
+whatsapp.db
+store/
+.whatsapp*
+.env
+
+# Fichiers temporaires / système
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

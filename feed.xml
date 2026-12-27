@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss version="2.0">
+  <channel>
+    <title>Journal des travaux — Sainte-Menehould</title>
+    <link>https://stephpoo.github.io/blog-Sainte-Menehould/</link>
+    <description>Suivi des travaux de rénovation d'un logement à Sainte-Menehould.</description>
+    <language>fr</language>
+    <lastBuildDate>Sun, 27 Dec 2026 23:13:32 +0000</lastBuildDate>
+    <item>
+      <title>Préparation du rez-de-chaussée</title>
+      <link>https://stephpoo.github.io/blog-Sainte-Menehould/#2026-12-26-preparation-rdc</link>
+      <guid isPermaLink="false">2026-12-26-preparation-rdc</guid>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Première journée de dépose réussie : les anciennes cloisons légères ont été démontées et les gravats triés. Les murs porteurs sont sains et prêts à être diagnostiqués pour l'isolation intérieure.
+
+Prochaine étape : marquage des nouvelles prises et passage du plombier pour le réseau eau chaude / eau froide.</description>
+    </item>
+    <item>
+      <title>Ouverture du chantier et premier état des lieux</title>
+      <link>https://stephpoo.github.io/blog-Sainte-Menehould/#2026-12-20-demarrage-chantier</link>
+      <guid isPermaLink="false">2026-12-20-demarrage-chantier</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Les clés sont récupérées et la première visite technique de la maison à Sainte-Menehould a permis de valider l'ordre des priorités : mise en sécurité électrique, dépose des anciens revêtements et vérification de la charpente.
+
+Les premières bennes sont prévues dès la semaine prochaine pour dégager le rez-de-chaussée avant l'intervention des artisans.</description>
+    </item>
+  </channel>
+</rss>

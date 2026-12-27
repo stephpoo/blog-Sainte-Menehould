@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Journal des travaux — Sainte-Menehould</title>
+  <meta name="description" content="Suivi en images et au fil de l'eau des travaux de rénovation d'un logement à Sainte-Menehould." />
+  <link rel="alternate" type="application/rss+xml" title="Journal des travaux — Flux RSS" href="feed.xml" />
+  <link rel="stylesheet" href="assets/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <span class="badge">Sainte-Menehould · Marne</span>
+        <h1>Journal des travaux</h1>
+        <p class="subtitle">Suivi du chantier étape par étape, mis à jour depuis le terrain.</p>
+      </div>
+      <nav class="header-actions" aria-label="Liens rapides">
+        <a href="#articles" class="btn btn-ghost">Articles</a>
+        <a href="#notifications" class="btn btn-primary">Suivre</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="status-bar" aria-label="Résumé du journal">
+      <span id="post-count">Chargement des entrées…</span>
+      <span class="dot" aria-hidden="true">•</span>
+      <span id="last-updated">—</span>
+      <a href="feed.xml" class="rss-pill" title="Flux RSS">
+        <svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true" fill="currentColor">
+          <circle cx="6.18" cy="17.82" r="2.18"></circle>
+          <path d="M4 4.44v2.83c7.03 0 12.73 5.7 12.73 12.73h2.83c0-8.59-6.97-15.56-15.56-15.56zm0 5.66v2.83c3.9 0 7.07 3.17 7.07 7.07h2.83c0-5.47-4.43-9.9-9.9-9.9z"></path>
+        </svg>
+        RSS
+      </a>
+    </section>
+
+    <section id="articles" class="timeline" aria-live="polite">
+      <div class="loading-state">Chargement du journal de chantier…</div>
+    </section>
+
+    <section id="notifications" class="notify-card" aria-labelledby="notify-title">
+      <div class="notify-copy">
+        <h2 id="notify-title">Être prévenu des nouvelles étapes</h2>
+        <p>
+          Inscrivez-vous pour recevoir un e-mail occasionnel à chaque grande avancée des travaux,
+          ou abonnez-vous directement au <a href="feed.xml">flux RSS</a>.
+        </p>
+      </div>
+
+      <!--
+        Pour activer Buttondown :
+          action="https://buttondown.com/api/emails/embed-subscribe/VOTRE-IDENTIFIANT"
+          name="email"
+        Pour activer Brevo :
+          remplacez le formulaire ci-dessous par le code d'intégration fourni par Brevo.
+      -->
+      <form
+        class="notify-form"
+        action="https://buttondown.com/api/emails/embed-subscribe/VOTRE-IDENTIFIANT"
+        method="post"
+        target="_blank"
+        onsubmit="return handleNewsletterSubmit(event)"
+      >
+        <label for="newsletter-email" class="sr-only">Adresse e-mail</label>
+        <input
+          id="newsletter-email"
+          name="email"
+          type="email"
+          placeholder="vous@exemple.fr"
+          required
+          autocomplete="email"
+        />
+        <button type="submit" class="btn btn-primary">S'inscrire</button>
+      </form>
+      <p id="notify-feedback" class="notify-feedback" hidden></p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>Maison à Sainte-Menehould — Blog statique hébergé sur GitHub Pages.</p>
+      <p><a href="feed.xml">Flux RSS (feed.xml)</a></p>
+    </div>
+  </footer>
+
+  <!-- Lightbox pour agrandir les photos -->
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Aperçu de la photo" hidden>
+    <button type="button" class="lightbox-close" aria-label="Fermer">&times;</button>
+    <img id="lightbox-img" src="" alt="" />
+    <p id="lightbox-caption" class="lightbox-caption"></p>
+  </div>
+
+  <script src="assets/app.js"></script>
+</body>
+</html>

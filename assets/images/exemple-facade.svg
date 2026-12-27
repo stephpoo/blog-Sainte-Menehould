@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-label="Illustration de la maison à Sainte-Menehould">
+  <rect width="800" height="450" fill="#e9e4da"/>
+  <rect y="330" width="800" height="120" fill="#d3cab9"/>
+  <polygon points="180,210 400,90 620,210" fill="#b85d38"/>
+  <rect x="210" y="210" width="380" height="160" fill="#f9f6f0" stroke="#c8bfb0" stroke-width="4"/>
+  <rect x="365" y="280" width="70" height="90" fill="#6d5d4e"/>
+  <rect x="255" y="245" width="70" height="60" fill="#a7bcc2" stroke="#6d5d4e" stroke-width="4"/>
+  <rect x="475" y="245" width="70" height="60" fill="#a7bcc2" stroke="#6d5d4e" stroke-width="4"/>
+  <text x="400" y="415" text-anchor="middle" font-family="sans-serif" font-size="22" fill="#5c635e">Photo d'exemple — Sainte-Menehould</text>
+</svg>
